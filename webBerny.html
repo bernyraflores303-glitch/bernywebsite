@@ -1,0 +1,176 @@
+
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Berny Raflores | Personal Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f4f7;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #1e3a8a;
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        header h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 18px;
+        }
+
+        nav {
+            background: white;
+            text-align: center;
+            padding: 15px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        nav a {
+            color: #1e3a8a;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        .card h2 {
+            color: #1e3a8a;
+            margin-bottom: 15px;
+        }
+
+        .info {
+            display: grid;
+            grid-template-columns: 150px 1fr;
+            gap: 12px;
+        }
+
+        .info strong {
+            color: #555;
+        }
+
+        footer {
+            background: #1e3a8a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 32px;
+            }
+
+            .info {
+                grid-template-columns: 1fr;
+                gap: 4px;
+            }
+
+            nav a {
+                margin: 0 7px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header id="home">
+        <h1>Berny Raflores</h1>
+        <p>Welcome to my personal website!</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#education">Education</a>
+    </nav>
+
+    <div class="container">
+
+        <section class="card" id="about">
+            <h2>About Me</h2>
+
+            <p>
+                Hello! My name is <strong>Berny Raflores</strong>.
+                I am 20 years old and currently studying Information
+                Technology. I am interested in learning about technology,
+                web development, and creating useful digital projects.
+            </p>
+        </section>
+
+        <section class="card" id="education">
+            <h2>Personal Information</h2>
+
+            <div class="info">
+                <strong>Name:</strong>
+                <span>Berny Raflores</span>
+
+                <strong>Age:</strong>
+                <span>20 years old</span>
+
+                <strong>Course:</strong>
+                <span>BSIT - WMAD</span>
+
+                <strong>School:</strong>
+                <span>ISU Santiago</span>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>My Goal</h2>
+
+            <p>
+                My goal is to improve my skills in Information Technology,
+                especially in web development and application development,
+                and use what I learn to create meaningful and useful projects.
+            </p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; Berny G. raflores.</p>
+    </footer>
+
+</body>
+</html>
+```
